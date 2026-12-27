@@ -1,14 +1,14 @@
 ﻿<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,10&height=210&section=header&text=Tusher%20Mondal&fontSize=62&fontAlignY=36&animation=fadeIn&desc=Manager%20-%20Management%20Reporting%20(CIB)%20%40%20HSBC%20%7C%20Systems%20%26%20AI%20Builder&descAlignY=56&descSize=16" alt="Tusher Mondal — Header"/>
+  <img src="https://raw.githubusercontent.com/Hurley2017/Hurley2017/main/assets/header.svg" alt="Tusher Mondal — Manager, Management Reporting (CIB) @ HSBC" width="100%"/>
 </div>
 
 <p align="center">
-  <a href="https://www.tusher.in/"><img src="https://img.shields.io/badge/Portfolio-tusher.in-0F4C3A?style=for-the-badge" alt="Portfolio"/></a>
-  <a href="https://www.tusher.in/Tusher_Mondal_CV.pdf"><img src="https://img.shields.io/badge/CV_PDF-1--Page-2563EB?style=for-the-badge" alt="Download CV (PDF)"/></a>
-  <a href="https://www.tusher.in/Tusher_Mondal_CV.xlsx"><img src="https://img.shields.io/badge/CV_Excel-4_Tabs-1B5E3A?style=for-the-badge" alt="Download CV (Excel)"/></a>
-  <a href="https://www.linkedin.com/in/tusher-mondal/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="https://leetcode.com/Hurley2017/"><img src="https://img.shields.io/badge/LeetCode-178_Solved-FFA116?style=for-the-badge" alt="LeetCode"/></a>
-  <a href="mailto:tusher9073mondal@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-D14836?style=for-the-badge" alt="Email"/></a>
+  <a href="https://www.tusher.in/"><img src="https://raw.githubusercontent.com/Hurley2017/Hurley2017/main/assets/btn-portfolio.svg" alt="Portfolio"/></a>
+  <a href="https://www.tusher.in/Tusher_Mondal_CV.pdf"><img src="https://raw.githubusercontent.com/Hurley2017/Hurley2017/main/assets/btn-cv-pdf.svg" alt="Download CV (PDF)"/></a>
+  <a href="https://www.tusher.in/Tusher_Mondal_CV.xlsx"><img src="https://raw.githubusercontent.com/Hurley2017/Hurley2017/main/assets/btn-cv-excel.svg" alt="Download CV (Excel)"/></a>
+  <a href="https://www.linkedin.com/in/tusher-mondal/"><img src="https://raw.githubusercontent.com/Hurley2017/Hurley2017/main/assets/btn-linkedin.svg" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/Hurley2017/"><img src="https://raw.githubusercontent.com/Hurley2017/Hurley2017/main/assets/btn-leetcode.svg" alt="LeetCode"/></a>
+  <a href="mailto:tusher9073mondal@gmail.com"><img src="https://raw.githubusercontent.com/Hurley2017/Hurley2017/main/assets/btn-email.svg" alt="Email"/></a>
 </p>
 
 <p align="center">
