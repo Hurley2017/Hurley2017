@@ -1,0 +1,44 @@
+<svg width="465" height="195" viewBox="0 0 465 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Tusher Mondal — GitHub Stats</title>
+  <desc>48 public repositories (67 total), 302 contributions in the last year, 270 commits, 5 stars, 570 Vercel deploys in 2026 (Top 7%).</desc>
+  <defs>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="464" height="194" rx="10" fill="#1a1b27" stroke="#2f334d"/>
+  <rect x="24" y="20" width="417" height="3" rx="1.5" fill="url(#accent)" opacity="0.9"/>
+
+  <text x="24" y="47" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="16" font-weight="700" fill="#70a5fd">Tusher Mondal — GitHub Stats</text>
+  <text x="441" y="46" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11" fill="#64748b">@Hurley2017 · Dec 2026</text>
+
+  <!-- Left column rows -->
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="12.5">
+    <text x="24" y="80" fill="#a9b1d6">Public / Total Repos</text>
+    <text x="255" y="80" text-anchor="end" font-weight="700" fill="#e2e8f0">48 / 67</text>
+
+    <text x="24" y="106" fill="#a9b1d6">Contributions (last 12 mos)</text>
+    <text x="255" y="106" text-anchor="end" font-weight="700" fill="#34d399">302</text>
+
+    <text x="24" y="132" fill="#a9b1d6">Commits (last 12 mos)</text>
+    <text x="255" y="132" text-anchor="end" font-weight="700" fill="#e2e8f0">270</text>
+
+    <text x="24" y="158" fill="#a9b1d6">Stars / PRs / Issues</text>
+    <text x="255" y="158" text-anchor="end" font-weight="700" fill="#e2e8f0">5 / 2 / 2</text>
+  </g>
+
+  <!-- Vertical divider -->
+  <line x1="280" y1="68" x2="280" y2="165" stroke="#2f334d" stroke-width="1"/>
+
+  <!-- Right highlight badge -->
+  <g transform="translate(302, 72)">
+    <circle cx="68" cy="40" r="36" fill="none" stroke="#2f334d" stroke-width="6"/>
+    <circle cx="68" cy="40" r="36" fill="none" stroke="url(#accent)" stroke-width="6" stroke-dasharray="210 226" stroke-linecap="round" transform="rotate(-90 68 40)"/>
+    <text x="68" y="36" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="16" font-weight="800" fill="#e2e8f0">Top 7%</text>
+    <text x="68" y="51" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="9.5" fill="#94a3b8">Vercel '26</text>
+    <text x="68" y="92" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="10.5" font-weight="600" fill="#70a5fd">570 deploys · 120.8K reqs</text>
+  </g>
+
+  <text x="24" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="10" fill="#64748b">Live GraphQL snapshot · Self-hosted SVG (zero external timeouts)</text>
+</svg>
