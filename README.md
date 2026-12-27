@@ -1,11 +1,11 @@
 ﻿<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,10&height=220&section=header&text=Tusher%20Mondal&fontSize=64&fontAlignY=34&animation=fadeIn&desc=Manager%20%E2%80%94%20Management%20Reporting%20(CIB)%20%40%20HSBC&descAlignY=54&descSize=17" alt="Tusher Mondal — Animated Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,10&height=220&section=header&text=Tusher%20Mondal&fontSize=64&fontAlignY=34&animation=fadeIn&desc=Manager%20%E2%80%94%20Management%20Reporting%20(CIB)%20%40%20HSBC%20%C2%B7%20Systems%20%26%20AI%20Builder&descAlignY=54&descSize=16" alt="Tusher Mondal — Animated Header"/>
 </div>
 
 <p align="center">
-  <a href="https://www.tusher.in/"><img src="https://img.shields.io/badge/Portfolio-tusher.in-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.tusher.in/Tusher_Mondal_CV.pdf"><img src="https://img.shields.io/badge/CV_·_PDF-2563EB?style=for-the-badge&logo=readme&logoColor=white" alt="Download CV (PDF)"/></a>
-  <a href="https://www.tusher.in/Tusher_Mondal_CV.xlsx"><img src="https://img.shields.io/badge/CV_·_Excel-1B5E3A?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Download CV (Excel)"/></a>
+  <a href="https://www.tusher.in/"><img src="https://img.shields.io/badge/Portfolio-tusher.in-0F4C3A?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.tusher.in/Tusher_Mondal_CV.pdf"><img src="https://img.shields.io/badge/CV_·_PDF_(1--Page)-2563EB?style=for-the-badge&logo=readme&logoColor=white" alt="Download CV (PDF)"/></a>
+  <a href="https://www.tusher.in/Tusher_Mondal_CV.xlsx"><img src="https://img.shields.io/badge/CV_·_Excel_(4_Tabs)-1B5E3A?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Download CV (Excel)"/></a>
   <a href="https://www.linkedin.com/in/tusher-mondal/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://leetcode.com/Hurley2017/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
   <a href="https://steamcommunity.com/id/Tusher_Mondal/"><img src="https://img.shields.io/badge/Steam-171A21?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"/></a>
@@ -14,16 +14,16 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=900&color=2D9CDB&center=true&vCenter=true&width=720&lines=I+turn+messy+data+into+decisions;Analytics+by+day%2C+engineering+by+passion;Local+AI+%7C+LM+Studio+%7C+SDXL+%7C+Orpheus+TTS;Excel+%7C+VBA+%7C+Power+BI+%7C+TM1+%7C+Alteryx;Building+apps+that+solve+real+problems" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2D9CDB&center=true&vCenter=true&width=760&lines=Enterprise+CIB+Analytics+%C3%97+Systems+Engineering;DLSS+4+%26+DX12+Video+Frame+Gen+%7C+Rust+P2P+Mesh;Next.js+%2B+Postgres+%7C+.NET+10+%7C+On-Device+AI;Top+7%25+Vercel+Deployer+(2026)+%7C+570+Deploys;Excel+%7C+VBA+%7C+Power+BI+%7C+IBM+TM1+%7C+Alteryx" alt="Typing SVG"/>
 </p>
 
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="170"><b>🚀 28+</b><br/><sub>Public Repositories</sub></td>
-      <td align="center" width="170"><b>🧩 200+</b><br/><sub>Problems Solved</sub></td>
-      <td align="center" width="170"><b>💼 5</b><br/><sub>Roles & Internships</sub></td>
-      <td align="center" width="170"><b>💻 9+</b><br/><sub>Years of Coding</sub></td>
+      <td align="center" width="175"><b>🚀 48</b><br/><sub>Public Repos (67 Total)</sub></td>
+      <td align="center" width="175"><b>▲ 570</b><br/><sub>Vercel Deploys · Top 7% ('26)</sub></td>
+      <td align="center" width="175"><b>🧩 200+</b><br/><sub>DSA Solved (178 LeetCode)</sub></td>
+      <td align="center" width="175"><b>💻 9+</b><br/><sub>Years of Coding (since '17)</sub></td>
     </tr>
   </table>
 </div>
@@ -32,26 +32,151 @@
 
 ## 📄 Download CV — Choose Your Mode
 
-Pick the format that fits your workflow (or use the interactive mode selector on [**tusher.in**](https://www.tusher.in/)):
+Updated **December 2026** — pick your preferred format (or use the interactive selector on [**tusher.in**](https://www.tusher.in/)):
 
 | Mode | Format | What's Inside | Download |
 | :--- | :---: | :--- | :---: |
-| **Traditional PDF** | `.pdf` | Classic 2-page LaTeX-typeset résumé built for quick reading, ATS parsers, and crisp printing | [**Download PDF**](https://www.tusher.in/Tusher_Mondal_CV.pdf) |
-| **Excel Workbook** | `.xlsx` | Traditional CV reimagined in Microsoft Excel — `CV`, formula-powered `Career Dashboard` with charts, filterable `Experience & Projects`, and 50-skill matrix | [**Download Excel**](https://www.tusher.in/Tusher_Mondal_CV.xlsx) · [Repo](https://github.com/Hurley2017/Excel_CV) |
-| **LaTeX Source** | `.tex` | Clean, reproducible LaTeX résumé markup for inspection or compilation | [**Download .tex**](https://www.tusher.in/Tusher_Mondal_CV.tex) |
+| **Executive PDF** | `.pdf` | Sharp **1-page** ATS-ready résumé with clickable repo, live-app, and certificate links | [**Download PDF**](https://www.tusher.in/Tusher_Mondal_CV.pdf) |
+| **Excel Workbook** | `.xlsx` | Traditional CV reimagined in Excel — **1-page CV**, formula-powered `Career Dashboard` with charts, filterable `15-project` ledger & `68-skill` matrix | [**Download Excel**](https://www.tusher.in/Tusher_Mondal_CV.xlsx) · [Repo](https://github.com/Hurley2017/Excel_CV) |
+| **LaTeX Source** | `.tex` | Clean, reproducible 1-page LaTeX résumé source | [**Download .tex**](https://www.tusher.in/Tusher_Mondal_CV.tex) |
 
 ---
 
 ## 💡 About Me
 
-I'm a **Manager — Management Reporting (CIB) at HSBC** in Bengaluru, India. I work across enterprise data — **Excel, VBA, Power BI, TM1, and Alteryx** — turning raw numbers into decisions. Away from the desk I keep the developer spark alive: running local AI models entirely on-device (**LLMs via LM Studio**, **Stable Diffusion SDXL/RealVisXL** for images, **Orpheus TTS** for voices), solving **200+** problems across LeetCode and HackerRank, and building projects ranging from an AI story-writer and a physics-based engine sound synth to a tiny Rust music player and an Excel-native CV.
+I'm a **Manager — Management Reporting (CIB) at HSBC** in Bengaluru (`3 yrs`, Intern → Manager). By day I own reporting and data-quality workflows across **Excel, VBA, Power BI, Power Query, IBM TM1, Alteryx, SQL, and Python**. Outside work I ship across systems, graphics, cross-platform apps, full-stack web, and **zero-cloud on-device AI** — from **C++/HLSL DirectX 12 DLSS 4 frame generation** to **Rust P2P meshes**, **.NET 10 desktop/media apps**, **Next.js + Neon Postgres portals**, and **local LLM / SDXL / TTS pipelines**.
 
-With an **MCA from Jadavpur University** and a **B.Sc (Hons) in Computer Science**, I sit at the intersection of analytics and engineering — crafting data-driven insights, automating workflows, and shipping full-stack apps in Python, JavaScript, and Rust.
-
-- 💼 **Current Role:** Manager — Management Reporting (CIB) @ **HSBC**
-- 🤖 **On-Device AI:** Local LLMs, SDXL / RealVisXL image pipelines, and Orpheus TTS — zero cloud dependency
-- 🧩 **DSA & Coding:** 178 solved on LeetCode (`72` Easy · `101` Medium · `5` Hard) + HackerRank certifications
+- 💼 **Current Role:** Manager — Management Reporting (CIB) @ **HSBC** (Jul 2024 – Present · converted from Analyst Intern)
+- ▲ **2026 Velocity:** **570** Vercel deployments (**Top 7%** globally), **120.8K** requests served, **295** GitHub contributions
+- 🧩 **DSA & Certs:** **178** LeetCode (`72E · 101M · 5H`, 31 solutions, `19.1K` views) + HackerRank SQL / Java / Python certs
+- 🎓 **Education:** MCA **8.8 CGPA** (Jadavpur University) · B.Sc Hons CS **9.41 CGPA** (WBSU)
 - 🌍 **Based in:** Bengaluru, Karnataka, India · Portfolio: [**www.tusher.in**](https://www.tusher.in/)
+
+---
+
+## 🚀 Flagship Projects (2026)
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🎞️ MediaFG <code>v1.0.0</code></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+        <img src="https://img.shields.io/badge/HLSL-76B900?style=flat-square" alt="HLSL"/>
+        <img src="https://img.shields.io/badge/DirectX_12-107C10?style=flat-square" alt="DX12"/>
+        <img src="https://img.shields.io/badge/DLSS_4-76B900?style=flat-square" alt="DLSS 4"/>
+      </p>
+      <p align="center">Real-time video frame-generation &amp; enhancement engine driving <b>DLSS 4 Multi-Frame Gen (2X–6X)</b>, RTX Hardware OFA, Driver Smooth Motion, and RTX VSR/TrueHDR (24/30fps → 48–180fps) with pure DX12 fallback on any GPU.</p>
+      <p align="center"><a href="https://github.com/Hurley2017/MediaFG">🔗 Repo</a> · <a href="https://github.com/Hurley2017/MediaFG/releases/latest">📦 Release</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🧲 MyTorrent <code>v4.3.0</code></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10"/>
+        <img src="https://img.shields.io/badge/Avalonia_12-8B44AC?style=flat-square" alt="Avalonia"/>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
+      </p>
+      <p align="center">Cross-platform BitTorrent P2P search, zero-copy GPU <code>libmpv</code> streamer &amp; download client for <b>Windows, macOS, Linux, Web &amp; Android</b> — 7 releases, OTA provider catalog, and collaborative PR reviews.</p>
+      <p align="center"><a href="https://magnet2torrent-iota.vercel.app">🌐 Web Portal</a> · <a href="https://github.com/Hurley2017/Magnet2Torrent">🔗 Repo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🕸️ T.U.S.H.E.R</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
+        <img src="https://img.shields.io/badge/Ed25519-0F4C3A?style=flat-square" alt="Ed25519"/>
+      </p>
+      <p align="center">Decentralized, zero-server personal file &amp; media mesh unifying Windows, Linux, macOS &amp; Android via LAN, Tailscale &amp; transitive relays — Ed25519 + SAS mutual auth &amp; conflict-safe event logs (<b>23/23 tests passing</b>).</p>
+      <p align="center"><a href="https://github.com/Hurley2017/T.U.S.H.E.R">🔗 View Repo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">✍️ Writer</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+        <img src="https://img.shields.io/badge/Gemma_31B-7C3AED?style=flat-square" alt="Gemma"/>
+        <img src="https://img.shields.io/badge/SDXL-0EA5E9?style=flat-square" alt="SDXL"/>
+        <img src="https://img.shields.io/badge/Orpheus_TTS-EC4899?style=flat-square" alt="TTS"/>
+      </p>
+      <p align="center">3-stage zero-cloud AI book pipeline: local LLM drafting with strict-JSON retries, RealVisXL cover/art generation with VRAM offload, dual-voice Orpheus 3B audiobook narration, and A5 PDF typesetting.</p>
+      <p align="center"><a href="https://github.com/Hurley2017/Writer">🔗 View Repo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🎓 NCIT Exam Portal</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+        <img src="https://img.shields.io/badge/Neon_Postgres-00E599?style=flat-square&logo=postgresql&logoColor=black" alt="Postgres"/>
+      </p>
+      <p align="center">Live full-stack MCQ &amp; SAQ assessment platform with teacher authoring, Student ID authentication, automated scoring &amp; evaluation, and English/Bengali internationalization.</p>
+      <p align="center"><a href="https://ncit-exam-portal.vercel.app">🌐 Live App</a> · <a href="https://github.com/Hurley2017/NCIT-Exam-Portal">🔗 Repo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🎮 HandHeld</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"/>
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
+        <img src="https://img.shields.io/badge/NVENC-76B900?style=flat-square" alt="NVENC"/>
+      </p>
+      <p align="center">Custom LAN PC-to-Android game streaming stack — DXGI capture → NVENC H.264 → MediaCodec (1440p60), WASAPI → AAC audio, HID gamepad input, and Steam game launcher grid.</p>
+      <p align="center"><a href="https://github.com/Hurley2017/HandHeld">🔗 View Repo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🎬 TheGameClipper</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/.NET_10_WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10"/>
+        <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square" alt="FFmpeg"/>
+        <img src="https://img.shields.io/badge/whisper.cpp-374151?style=flat-square" alt="Whisper"/>
+      </p>
+      <p align="center">Zero-NuGet Windows desktop highlight clipper using adaptive Z-score audio bursts, motion detection, optional local Whisper callouts &amp; NVENC H.264/HEVC/AV1 exports.</p>
+      <p align="center"><a href="https://github.com/Hurley2017/TheGameClipper">🔗 View Repo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🍿 AutoJellyFin <code>v1.0.0</code></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron"/>
+        <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+        <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor"/>
+      </p>
+      <p align="center">Zero-configuration Jellyfin client for Windows &amp; Android featuring UDP 7359 broadcast + concurrent <code>/24</code> subnet scanning to bypass hostel DHCP churn and AP isolation.</p>
+      <p align="center"><a href="https://github.com/Hurley2017/AutoJellyFin">🔗 Repo</a> · <a href="https://github.com/Hurley2017/AutoJellyFin/releases/latest">📦 Release</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">📡 LanDrop <code>v1.0.5</code></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+        <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square" alt="Tailscale"/>
+      </p>
+      <p align="center">P2P distributed virtual storage drive mounted at <code>Z:</code> across LAN &amp; Tailscale with synchronized mapping tables and instant HTTP Range streaming.</p>
+      <p align="center"><a href="https://github.com/Hurley2017/LanDrop">🔗 View Repo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">📗 Excel CV</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Excel-1B5E3A?style=flat-square&logo=googlesheets&logoColor=white" alt="Excel"/>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      </p>
+      <p align="center">4-tab interactive Excel CV: crisp 1-page print-ready résumé sheet, formula-driven Career Dashboard with charts, filterable 15-project ledger &amp; 68-skill matrix.</p>
+      <p align="center"><a href="https://www.tusher.in/Tusher_Mondal_CV.xlsx">📥 Download .xlsx</a> · <a href="https://github.com/Hurley2017/Excel_CV">🔗 Repo</a></p>
+    </td>
+  </tr>
+</table>
+
+> **More shipped open-source & client work:** [**Ranbakure**](https://www.ranbakure.com) *(live marathon site, Flask + Leaflet/COROS)* · [**Suraksha Portal**](https://suraksha-orcin-pi.vercel.app) *(live RBAC clinic CRM)* · [**Piston-And-Sound**](https://github.com/Hurley2017/Piston-And-Sound) *(Web Audio engine synth)* · [**Rusty Radio**](https://github.com/Hurley2017/Rusty_Radio) *(minimal Rust player, v1.0.0)* · [**Windows-Debloater**](https://github.com/Hurley2017/Windows-Debloater) *(v1.0.0)* · [**SteamPaper**](https://github.com/Hurley2017/SteamPaper) *(v1.0.0)* · [**HandMouse**](https://github.com/Hurley2017/HandMouse) *(OpenCV)* · [**AGG Web**](https://github.com/Hurley2017/AGG_WEB) *(MCA MulVAL thesis)* · [**Perspective Pivot**](https://github.com/Hurley2017/Perspective_Pivot)
+
+<p align="center">
+  <a href="https://github.com/Hurley2017?tab=repositories">
+    <img src="https://img.shields.io/badge/View_All_48_Public_Repos-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="View All Repos"/>
+  </a>
+</p>
 
 ---
 
@@ -62,7 +187,7 @@ With an **MCA from Jadavpur University** and a **B.Sc (Hons) in Computer Science
 | **Manager — Management Reporting — CIB** | [HSBC](https://www.hsbc.com/) | Jul 2024 — Present | Bengaluru, India |
 | **Analyst Intern** *(converted to full-time)* | [HSBC](https://www.hsbc.com/) | Jan 2024 — Jul 2024 | Chennai, India |
 | **Data Science Intern** *(CSI Summer Internship)* | [Celebal Technologies](https://celebaltech.com/) | Jun 2023 — Aug 2023 | Remote |
-| **Python Development Intern** | [CodeClause](https://codeclause.com/) | May 2023 — Jun 2023 | Kolkata, India · Remote |
+| **Python Development Intern** | [CodeClause](https://codeclause.com/) | May 2023 — Jun 2023 | Kolkata · Remote |
 | **Software Developer Intern** | [Phoenix India R&D Group](https://www.phoenixindiabiogas.com/) | May 2022 — Oct 2022 | Kolkata, India |
 
 ---
@@ -71,7 +196,7 @@ With an **MCA from Jadavpur University** and a **B.Sc (Hons) in Computer Science
 
 <table>
   <tr>
-    <td width="220"><b>📊 Data & Analytics</b></td>
+    <td width="215"><b>📊 Data & Analytics</b></td>
     <td>
       <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=googlesheets&logoColor=white" alt="Excel"/>
       <img src="https://img.shields.io/badge/VBA-134078?style=flat-square" alt="VBA"/>
@@ -80,215 +205,92 @@ With an **MCA from Jadavpur University** and a **B.Sc (Hons) in Computer Science
       <img src="https://img.shields.io/badge/IBM_TM1-052FAD?style=flat-square" alt="TM1"/>
       <img src="https://img.shields.io/badge/Alteryx-0078C8?style=flat-square" alt="Alteryx"/>
       <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
       <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>🤖 Local AI & Models</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/LM_Studio-6F7CF3?style=flat-square" alt="LM Studio"/>
-      <img src="https://img.shields.io/badge/Local_LLMs-7C3AED?style=flat-square" alt="Local LLMs"/>
-      <img src="https://img.shields.io/badge/Stable_Diffusion_SDXL-0EA5E9?style=flat-square" alt="SDXL"/>
-      <img src="https://img.shields.io/badge/RealVisXL-EC4899?style=flat-square" alt="RealVisXL"/>
-      <img src="https://img.shields.io/badge/Orpheus_TTS-00A6B4?style=flat-square" alt="Orpheus TTS"/>
-      <img src="https://img.shields.io/badge/Embedded_ML-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="Embedded ML"/>
     </td>
   </tr>
   <tr>
     <td><b>💻 Languages</b></td>
     <td>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/>
       <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"/>
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/>
       <img src="https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
-      <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/>
-      <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"/>
-      <img src="https://img.shields.io/badge/OpenEdge_ABL-003366?style=flat-square" alt="OpenEdge ABL"/>
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+      <img src="https://img.shields.io/badge/HLSL-76B900?style=flat-square" alt="HLSL"/>
+      <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell"/>
     </td>
   </tr>
   <tr>
-    <td><b>⚙️ Frameworks & Libraries</b></td>
+    <td><b>🎮 Systems, GPU & Media</b></td>
     <td>
-      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-      <img src="https://img.shields.io/badge/Flask-1F2937?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
-      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django"/>
-      <img src="https://img.shields.io/badge/Express-1F2937?style=flat-square&logo=express&logoColor=white" alt="Express"/>
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+      <img src="https://img.shields.io/badge/DirectX_12-107C10?style=flat-square" alt="DX12"/>
+      <img src="https://img.shields.io/badge/DLSS_4_%2F_RTX_OFA-76B900?style=flat-square" alt="DLSS 4"/>
+      <img src="https://img.shields.io/badge/NVENC-76B900?style=flat-square" alt="NVENC"/>
+      <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square" alt="FFmpeg"/>
+      <img src="https://img.shields.io/badge/libmpv-5B2C6F?style=flat-square" alt="libmpv"/>
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
-      <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets"/>
-      <img src="https://img.shields.io/badge/Web_Audio_API-E11D48?style=flat-square" alt="Web Audio API"/>
+      <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square" alt="Tailscale"/>
+      <img src="https://img.shields.io/badge/Ed25519-0F4C3A?style=flat-square" alt="Ed25519"/>
     </td>
   </tr>
   <tr>
-    <td><b>🗄️ Databases</b></td>
+    <td><b>⚙️ Frameworks & UI</b></td>
     <td>
+      <img src="https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+      <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+      <img src="https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10"/>
+      <img src="https://img.shields.io/badge/Avalonia_12-8B44AC?style=flat-square" alt="Avalonia"/>
+      <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron"/>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
+      <img src="https://img.shields.io/badge/Flask-1F2937?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>🤖 On-Device AI</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/LM_Studio-6F7CF3?style=flat-square" alt="LM Studio"/>
+      <img src="https://img.shields.io/badge/Gemma_31B-7C3AED?style=flat-square" alt="Gemma"/>
+      <img src="https://img.shields.io/badge/SDXL_%2F_RealVisXL-0EA5E9?style=flat-square" alt="SDXL"/>
+      <img src="https://img.shields.io/badge/Orpheus_3B_TTS-EC4899?style=flat-square" alt="Orpheus"/>
+      <img src="https://img.shields.io/badge/whisper.cpp-374151?style=flat-square" alt="Whisper"/>
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>🗄️ Data & Cloud</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL_(Neon)-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="Postgres"/>
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
       <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-      <img src="https://img.shields.io/badge/Microsoft_Access-A4373A?style=flat-square" alt="Microsoft Access"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>🔧 Tools & Platforms</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
       <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+      <img src="https://img.shields.io/badge/GCP_Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="GCP"/>
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-      <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman"/>
-      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square" alt="VS Code"/>
-      <img src="https://img.shields.io/badge/Nmap-0F766E?style=flat-square" alt="Nmap"/>
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
     </td>
   </tr>
 </table>
 
 ---
 
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">✍️ Writer</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-        <img src="https://img.shields.io/badge/Local_LLM-7C3AED?style=flat-square" alt="LLM"/>
-        <img src="https://img.shields.io/badge/SDXL-0EA5E9?style=flat-square" alt="SDXL"/>
-        <img src="https://img.shields.io/badge/TTS-EC4899?style=flat-square" alt="TTS"/>
-      </p>
-      <p align="center">On-device AI storytelling pipeline — drafts stories with a local LLM (LM Studio), generates photorealistic RealVisXL (SDXL) covers, and narrates dual-voice audiobooks with Orpheus TTS.</p>
-      <p align="center"><a href="https://github.com/Hurley2017/Writer">🔗 View Repo</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🏎️ Piston-And-Sound</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-        <img src="https://img.shields.io/badge/Web_Audio_API-E11D48?style=flat-square" alt="Web Audio API"/>
-      </p>
-      <p align="center">Physics-based engine sound synthesized in the browser — procedural audio driven by cylinder count, RPM, firing order, and pulse attack shapes.</p>
-      <p align="center"><a href="https://github.com/Hurley2017/Piston-And-Sound">🔗 View Repo</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🎵 Rusty Radio</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
-      </p>
-      <p align="center">An ultra-lightweight music player that consumes bare-minimum system resources. Old-school, focused tech that just works in the background.</p>
-      <p align="center"><a href="https://github.com/Hurley2017/Rusty_Radio">🔗 View Repo</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🖐️ HandMouse</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
-      </p>
-      <p align="center">Turns hand gestures into mouse actions using just a webcam — real-time computer vision meets everyday utility.</p>
-      <p align="center"><a href="https://github.com/Hurley2017/HandMouse">🔗 View Repo</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">📗 Excel CV</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Excel-1B5E3A?style=flat-square&logo=googlesheets&logoColor=white" alt="Excel"/>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-        <img src="https://img.shields.io/badge/openpyxl-217346?style=flat-square" alt="openpyxl"/>
-      </p>
-      <p align="center">Traditional CV reimagined in Microsoft Excel — 4 tabs with a print-ready résumé sheet, formula-driven Career Dashboard, charts, and filterable project & skill tables.</p>
-      <p align="center">
-        <a href="https://www.tusher.in/Tusher_Mondal_CV.xlsx">📥 Download .xlsx</a> · <a href="https://github.com/Hurley2017/Excel_CV">🔗 Repo</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">📊 Perspective Pivot</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-      </p>
-      <p align="center">A web view framework that renders raw binary files into an interactive pivot-table structure, making binary data explorable in the browser.</p>
-      <p align="center"><a href="https://github.com/Hurley2017/Perspective_Pivot">🔗 View Repo</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🕸️ AGG Web</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-      </p>
-      <p align="center">Web interface for generating and visualising attack graphs — the applied side of my MCA thesis on customizing MulVAL for digital forensics.</p>
-      <p align="center">
-        <a href="https://attack-graph-generator.vercel.app/">🌐 Live Demo</a> · <a href="https://github.com/Hurley2017/AGG_WEB">🔗 Repo</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">📧 Email Spam Classifier</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-      </p>
-      <p align="center">Machine-learning email spam detection system built during the Celebal Technologies internship — trained with scikit-learn and deployed live on Vercel.</p>
-      <p align="center">
-        <a href="https://email-spam-tusher.vercel.app/">🌐 Live Demo</a> · <a href="https://github.com/Hurley2017/Email_Spam">🔗 Repo</a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">📡 Socket Streaming</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-        <img src="https://img.shields.io/badge/TCP%2FIP-334155?style=flat-square" alt="TCP/IP"/>
-      </p>
-      <p align="center">Cross-platform P2P file sharing over TCP/IP sockets — chunked transfer with automatic signing, utilizing the full capacity of the network interface.</p>
-      <p align="center"><a href="https://github.com/Hurley2017/Socket_Streaming">🔗 View Repo</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🚆 Railway Reservation System</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Flask-1F2937?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-      </p>
-      <p align="center">Full-stack train booking system with multi-level access enabling seat reservations alongside admin management for schedules, trains, and transactions.</p>
-      <p align="center"><a href="https://github.com/Hurley2017?tab=repositories">🔗 View Profile Repos</a></p>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://github.com/Hurley2017?tab=repositories">
-    <img src="https://img.shields.io/badge/View_All_28+_Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="View All Repos"/>
-  </a>
-</p>
-
----
-
-## 🎓 Education
+## 🎓 Education & Achievements
 
 | Degree | Institution | Year | Score |
 |--------|-------------|------|-------|
-| **MCA — Computer Engineering** | Jadavpur University | 2022 – 2024 | CGPA 8.8 |
-| **B.Sc (Hons) — Computer Science** | Acharya Prafulla Chandra College (WBSU) | 2019 – 2022 | CGPA 9.4 |
-| **Higher Secondary** | Nebadhai High School (WBCHSE) | 2016 – 2019 | 80% |
-| **Secondary** | Duttapukur Adarsha Vidyapith (WBBSE) | 2010 – 2016 | 75% |
+| **MCA — Computer Engineering** | Jadavpur University | 2022 – 2024 | **8.8 CGPA** (First Class) |
+| **B.Sc (Hons) — Computer Science** | Acharya Prafulla Chandra College (WBSU) | 2019 – 2022 | **9.41 CGPA** |
+| **Higher Secondary (WBCHSE)** | Nebadhai High School | 2016 – 2019 | **80.04%** (A+) |
+| **Secondary (WBBSE)** | Duttapukur Adarsha Vidyapith | 2010 – 2016 | **75.71%** (A) |
 
----
-
-## 🏅 Achievements
-
-- 🏆 **HackerRank Certified** — Python (Basic), SQL (Basic), Java (Basic)
-- 🧩 **200+ Competitive Programming Problems** — 178 on LeetCode alone (`72` Easy · `101` Medium · `5` Hard)
-- ⚡ **LeetCode 50 Days Badge 2022** — consistent daily solving streak, 30 published solutions, 19.1K profile views
-- 🎓 **Final Year Thesis** — Customizing MulVAL for Attack Graph Generation with network-simulated digital forensics
-- 🔬 **CSI Summer Internship 2023** — selected for Celebal Technologies' data science internship under senior mentorship
+- ▲ **Vercel Wrapped 2026:** **570 deployments** (**Top 7%** of Vercel deployers), **120,804 requests** & **14.8 GB** served across 10 new projects
+- 🏆 **HackerRank Certified:** [SQL (Basic)](https://www.hackerrank.com/certificates/729783b2795c) · [Java (Basic)](https://www.hackerrank.com/certificates/d6115e4f3ffb) · [Python (Basic)](https://www.hackerrank.com/certificates/20186f7a8857)
+- ✅ **LinkedIn Skill Assessments:** Passed in `C`, `C++`, `Git` & `Front-End Development`
+- 🧩 **200+ DSA Problems:** **178** on LeetCode (`72` Easy · `101` Medium · `5` Hard), **31** published solutions, **19.1K** profile views, **50 Days Badge 2022**
+- 🎓 **MCA Thesis:** *Customizing MulVAL for Attack Graph Generation with Network-Simulated Digital Forensics*
 
 ---
 
@@ -301,10 +303,6 @@ With an **MCA from Jadavpur University** and a **B.Sc (Hons) in Computer Science
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hurley2017&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Hurley2017&theme=tokyonight&no-frame=true&margin-w=15&column=7" alt="GitHub Trophies"/>
 </p>
 
 ---
@@ -321,42 +319,15 @@ With an **MCA from Jadavpur University** and a **B.Sc (Hons) in Computer Science
 
 ---
 
-## 🎮 Hobbies & Interests
-
-- 🧩 **Competitive Programming** — 200+ problems on LeetCode & HackerRank
-- 🎮 **Gaming** — Steam regular; Genshin Impact fan
-- 🎧 **Music & Audio** — built my own ultra-light music player (Rusty Radio)
-- 📷 **Photography** — capturing moments that tell stories
-- 🤖 **AI Tinkering** — local LLMs, SDXL, TTS experiments
-- 📖 **Storytelling** — from reading stories to building an AI agent that writes and narrates audiobooks
-
----
-
 ## 📫 Let's Connect
 
 <p align="center">
-  I'm always open to interesting conversations, collaborations and opportunities — reach out any time!
+  <a href="https://www.tusher.in/"><img src="https://img.shields.io/badge/Website-tusher.in-0F4C3A?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/></a>
+  <a href="mailto:tusher9073mondal@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/tusher-mondal/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/Hurley2017"><img src="https://img.shields.io/badge/GitHub-Follow-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://leetcode.com/Hurley2017/"><img src="https://img.shields.io/badge/LeetCode-Hurley2017-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 </p>
-
-<p align="center">
-  <a href="https://www.tusher.in/">
-    <img src="https://img.shields.io/badge/Website-tusher.in-blue?style=for-the-badge&logo=google-chrome" alt="Website"/>
-  </a>
-  <a href="mailto:tusher9073mondal@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say_Hello-red?style=for-the-badge&logo=gmail" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/tusher-mondal/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/Hurley2017">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://leetcode.com/Hurley2017/">
-    <img src="https://img.shields.io/badge/LeetCode-Grinding-orange?style=for-the-badge&logo=leetcode" alt="LeetCode"/>
-  </a>
-</p>
-
----
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,10&height=120&section=footer&animation=fadeIn" alt="Animated Footer"/>
@@ -364,8 +335,4 @@ With an **MCA from Jadavpur University** and a **B.Sc (Hons) in Computer Science
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Hurley2017&color=blue&style=flat-square&label=Profile+Views" alt="Profile Views"/>
-</p>
-
-<p align="center">
-  <i>"The only way to do great work is to love what you do." — Steve Jobs</i>
 </p>
